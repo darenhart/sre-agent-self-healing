@@ -8,7 +8,7 @@ import { DebuggerModule } from './agents/debugger/debugger.module';
   imports: [
     ConfigModule.forRoot({
       isGlobal: true,
-      validate: validateEnv,
+      // Validation is done in main.ts after dotenv loads
     }),
     OrchestratorModule,
     DebuggerModule,

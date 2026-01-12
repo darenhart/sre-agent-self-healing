@@ -2,6 +2,10 @@ import { NestFactory } from '@nestjs/core';
 import { AppModule } from './app.module';
 import { validateEnv } from './config/env.config';
 import { Logger } from '@nestjs/common';
+import * as dotenv from 'dotenv';
+
+// Load .env file before anything else
+dotenv.config();
 
 async function bootstrap() {
   const logger = new Logger('Bootstrap');
