@@ -6,7 +6,9 @@
       "WebFetch(domain:vercel.com)",
       "WebSearch",
       "WebFetch(domain:www.anthropic.com)",
-      "Bash(git add:*)"
+      "Bash(git add:*)",
+      "Bash(git commit -m \"$\\(cat <<''EOF''\nfeat: add Claude Code configuration for optimized development\n\n- Add .claude/rules.md with project standards and conventions\n- Add 4 custom skills: add-tool, test-scenario, create-scenario, agent-trace\n- Add 2 sub-agents: tool-implementor, scenario-tester\n- Add memory template for persistent learnings\n\nThis configuration optimizes token usage, automates repetitive tasks,\nand maintains project context throughout development.\n\nCo-Authored-By: Claude Sonnet 4.5 <noreply@anthropic.com>\nEOF\n\\)\")",
+      "Bash(npm install:*)"
     ]
   }
 }
